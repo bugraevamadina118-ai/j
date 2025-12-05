@@ -1,0 +1,103 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f3edb0;
+        }
+        
+        .container {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-gap: 20px;
+            padding: 20px;
+        }
+        
+        .header {
+            grid-column: 1 / -1;
+            background-color: #000000cc;
+            color: rgb(238, 255, 0);
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .k1 {
+            grid-column: 1 / -1;
+            display: flex;
+            justify-content: space-around;
+            background-color: #00ff11;
+            
+            padding: 10px 0;
+        }
+        
+        .k1 a {
+            
+            text-decoration: none;
+            padding: 10px;
+            color: rgb(164, 0, 88);
+        }
+        .k2 {
+            grid-column: 1 / -1;
+            display: flex;
+            justify-content: space-around;
+            background-color: #fa91de;
+            color: rgb(192, 167, 167);
+            padding: 10px 0;
+        }
+        
+        .k2 a {
+            color: rgb(199, 239, 223);
+            text-decoration: none;
+            padding: 10px;
+        }
+        
+        .hero {
+            grid-column: 1 / -1;
+            background-color: #a1feaf9c;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 35px;
+            margin-bottom: 20px;
+            color: rgb(249, 47, 141);
+        }
+        
+        .hero p {
+            font-size: 20px;
+            color: #ffffff;
+        }
+        
+        .content {
+            grid-column: 1 / -1;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-gap: 20px;
+        }
+        
+        .content-item {
+            background-color: #9dff00;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgb(0, 0, 0);
+            width: 200px;
+   
+        }
+        
+        .content-item h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        
+        .content-item p {
+            font-size: 16px;
+            color: #ffffff;
+        }
+        
+        .footer {
+            grid-column: 1 / -1;
+            background-color: #83cce870;
+            color: rgb(255, 255, 255);
+            padding: 20px;
+            text-align: center;
+        }
